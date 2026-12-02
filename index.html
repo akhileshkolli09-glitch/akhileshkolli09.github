@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Alex Morgan, engineering student.">
+  <title>Alex Morgan | Engineering Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Home"><span class="brand-mark">AM</span><span>Alex Morgan</span></a>
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links">
+        <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#contact">Let's Talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Available for internships</p>
+          <h1>Engineering ideas.<br><em>Building solutions.</em></h1>
+          <p class="hero-lede">I'm Alex, a first-year engineering student turning curiosity into practical projects through design, code, and hands-on learning.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View My Work <span>↗</span></a>
+            <a class="button button-secondary" href="assets/alex-morgan-resume.txt" download>Download Resume <span>↓</span></a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>01</strong><span>Year of study</span></div>
+            <div><strong>06+</strong><span>Projects built</span></div>
+            <div><strong>02</strong><span>Clubs joined</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="portrait-card">
+            <div class="portrait-placeholder"><span>AM</span></div>
+            <div class="status-card"><span class="status-dot"></span><div><small>Current focus</small><strong>CAD & Robotics</strong></div></div>
+          </div>
+          <div class="coordinate coordinate-x">X 48.860</div><div class="coordinate coordinate-y">Y 02.352</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow"><span></span> About me</p><h2>Curious by nature.<br><em>Engineer by choice.</em></h2></div>
+        <div class="about-grid">
+          <div class="about-copy reveal"><p>I’m an undergraduate engineering student with a growing passion for solving everyday problems through thoughtful design and technology.</p><p>When I'm not studying, you'll find me experimenting with Arduino projects, sketching ideas in CAD, or collaborating with peers to bring concepts to life.</p><a class="text-link" href="#contact">More about my journey <span>→</span></a></div>
+          <div class="profile-card reveal">
+            <div class="profile-row"><span>Degree</span><strong>B.Tech in Engineering</strong></div>
+            <div class="profile-row"><span>Institution</span><strong>National Institute of Technology</strong></div>
+            <div class="profile-row"><span>Expected</span><strong>May 2029</strong></div>
+            <div class="profile-row"><span>Location</span><strong>India</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-heading centered reveal"><p class="eyebrow"><span></span> What I do</p><h2>Skills & <em>toolkit</em></h2></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="skill-icon">⌘</div><h3>Programming</h3><p>Building logical foundations and useful software tools.</p><div class="tags"><span>Python</span><span>C</span><span>HTML/CSS</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon">◫</div><h3>CAD & Design</h3><p>Turning ideas into precise 3D models and drawings.</p><div class="tags"><span>AutoCAD</span><span>Fusion 360</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon">◎</div><h3>Prototyping</h3><p>Creating practical prototypes with sensors and circuits.</p><div class="tags"><span>Arduino</span><span>IoT</span><span>R&D</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="projects-head reveal"><div class="section-heading"><p class="eyebrow"><span></span> Selected work</p><h2>Featured <em>projects</em></h2></div><a class="text-link" href="#contact">Request full portfolio <span>→</span></a></div>
+        <div class="project-grid">
+          <article class="project-card reveal"><div class="project-art art-blue"><div class="circuit"><i></i><i></i><i></i><i></i><b></b></div><span>01</span></div><div class="project-info"><p>IoT · Arduino</p><h3>Smart Plant Monitor</h3><span>A compact system that tracks soil moisture and sends watering alerts.</span></div></article>
+          <article class="project-card reveal"><div class="project-art art-orange"><div class="gear">⚙</div><span>02</span></div><div class="project-info"><p>CAD · Mechanical</p><h3>Mini Gearbox Assembly</h3><span>A modeled and tested gearbox designed for low-cost learning kits.</span></div></article>
+          <article class="project-card reveal"><div class="project-art art-green"><div class="dashboard"><i></i><i></i><i></i></div><span>03</span></div><div class="project-info"><p>Python · Data</p><h3>Energy Usage Tracker</h3><span>A simple dashboard that visualizes household energy consumption.</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal"><p class="eyebrow"><span></span> Get in touch</p><h2>Have an idea?<br><em>Let's build it.</em></h2><p>I’m open to internships, projects, and conversations about engineering.</p><div class="contact-details"><a href="mailto:alex.morgan@example.com">✉ <span>alex.morgan@example.com</span></a><a href="tel:+910000000000">☎ <span>+91 00000 00000</span></a></div></div>
+        <form class="contact-form reveal" id="contactForm"><label>Name<input type="text" name="name" placeholder="Your name" required></label><label>Email<input type="email" name="email" placeholder="you@example.com" required></label><label>Message<textarea name="message" placeholder="Tell me about your project..." required></textarea></label><button class="button button-primary" type="submit">Send Message <span>↗</span></button><p class="form-status" aria-live="polite"></p></form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">AM</span><span>Alex Morgan</span></a><p>© 2026 Alex Morgan</p><div><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="GitHub">GH</a></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
